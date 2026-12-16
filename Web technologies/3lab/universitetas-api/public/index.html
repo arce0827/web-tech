@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universiteto fakultetai</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>Vilniaus Universiteto fakultetai</h1>
+        <nav>
+            <ul>
+                <li><a href="#sarasas">Fakultetai</a></li>
+                <li><a href="#forma">Naujas fakultetas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div id="pranesimas" hidden></div>
+        <div id="krovimas" hidden>
+            <span class="spinner"></span> Kraunama...
+        </div>
+
+        <section id="sarasas">
+            <h2>Fakultetai</h2>
+            <div id="fakultetai"></div>
+        </section>
+
+        <section id="forma">
+            <h2 id="formos-antraste">Naujas fakultetas</h2>
+            <form id="fakulteto-forma" novalidate>
+                <ul id="formos-klaidos" class="klaidu-blokas" hidden></ul>
+
+                <label>Pavadinimas <input name="fakulteto_pavadinimas" required></label>
+                <label>Įsteigimo data <input type="date" name="fakulteto_isteigimo_data" required></label>
+
+                <fieldset>
+                    <legend>Adresas</legend>
+                    <label>Gatvė <input name="adresas.gatve" required></label>
+                    <label>Miestas <input name="adresas.miestas" required></label>
+                    <label>Pašto kodas <input name="adresas.pasto_kodas" placeholder="LT-12345" required></label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Programa</legend>
+                    <label>Lygis
+                        <select name="programa.0.lygis" required>
+                            <option value="">-- pasirinkite --</option>
+                            <option value="bakalauras">Bakalauras</option>
+                            <option value="magistras">Magistras</option>
+                            <option value="doktorantura">Doktorantūra</option>
+                        </select>
+                    </label>
+                    <label>Programos pavadinimas <input name="programa.0.studiju_programos_pavadinimas" required></label>
+                    <label>Erasmus šalis <input name="programa.0.erasmus_partneris.salis"></label>
+                    <label>Erasmus universitetas <input name="programa.0.erasmus_partneris.erasmus_universitetas"></label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Dalykas</legend>
+                    <label>Kodas <input name="programa.0.dalykas.0.kodas" placeholder="ABC-101" required></label>
+                    <label>Pavadinimas <input name="programa.0.dalykas.0.dalyko_pavadinimas" required></label>
+                    <label>Kreditai <input type="number" name="programa.0.dalykas.0.kreditai" required></label>
+                    <label>Pažymių vidurkis <input type="number" step="0.01" name="programa.0.dalykas.0.studentu_pazymiu_vidurkis" required></label>
+                    <label>Dėstytojo laipsnis
+                        <select name="programa.0.dalykas.0.destytojas.laipsnis" required>
+                            <option value="">-- pasirinkite --</option>
+                            <option>prof. dr.</option>
+                            <option>habil. dr.</option>
+                            <option>doc. dr.</option>
+                            <option>dr.</option>
+                            <option>lekt.</option>
+                            <option>prakt.</option>
+                        </select>
+                    </label>
+                    <label>Dėstytojo vardas <input name="programa.0.dalykas.0.destytojas.vardas" required></label>
+                    <label>Dėstytojo pavardė <input name="programa.0.dalykas.0.destytojas.pavarde" required></label>
+                </fieldset>
+
+                <button type="submit">Išsaugoti</button>
+                <button type="reset">Atšaukti</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Vilniaus Universiteto fakultetų sistema &copy; 2026</p>
+    </footer>
+
+    <script type="module" src="js/app.js"></script>
+</body>
+</html>

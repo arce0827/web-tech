@@ -26,10 +26,39 @@
                 "destytojas": {
                   "laipsnis": "prof. dr.",
                   "vardas": "Jonas",
-                  "pavarde": "Jonaitis"
+                  "pavarde": "Tu"
                 },
                 "kreditai": 5,
                 "studentu_pazymiu_vidurkis": 9.85
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "fakulteto_pavadinimas": "Matematikos ir Informatikos fakultetas",
+        "fakulteto_isteigimo_data": "2026-12-08",
+        "id": 2,
+        "adresas": {
+          "gatve": "Studentų g. 39",
+          "miestas": "Vilnius",
+          "pasto_kodas": "LT-08106"
+        },
+        "programa": [
+          {
+            "lygis": "bakalauras",
+            "studiju_programos_pavadinimas": "Programų sistemu inžinerija",
+            "dalykas": [
+              {
+                "kodas": "PS-100",
+                "dalyko_pavadinimas": "Interneto technologijos",
+                "kreditai": 6,
+                "studentu_pazymiu_vidurkis": 5,
+                "destytojas": {
+                  "laipsnis": "prof. dr.",
+                  "vardas": "Jonas",
+                  "pavarde": "Tumas"
+                }
               }
             ]
           }
